@@ -7,8 +7,8 @@
 
 ## 💻 About Me  
 
-I’m a **Full Stack Developer** with 2+ years of experience in designing and optimizing modern web apps.  
-I specialize in **React**, **Next.js**, **Node.js**, and **AWS**, crafting efficient, user-focused solutions that scale.  
+I’m a **Full Stack Developer** with 3+ years of experience in designing and optimizing modern web apps.  
+I specialize in **React**, **Next.js**, **Node.js**, **DotNet**, and **AWS**, crafting efficient, user-focused solutions that scale.  
 
 ## 🧠 Tech Stack  
 
